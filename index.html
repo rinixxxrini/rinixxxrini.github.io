@@ -11,14 +11,14 @@
 <meta property="og:title" content="GOODS LIST · BL 콜라보 팝업 & 카페 리스트">
 <meta property="og:description" content="BL 콜라보 팝업스토어·카페 굿즈 리스트와 구매 특전 계산기. 굿즈를 담으면 특전 개수와 합계를 바로 계산해요.">
 <meta property="og:url" content="https://rinixxxrini.github.io/">
-<meta property="og:image" content="https://rinixxxrini.github.io/img/og.jpg?v=20261127">
+<meta property="og:image" content="https://rinixxxrini.github.io/img/og.jpg?v=20261211">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GOODS LIST · BL 콜라보 팝업 & 카페 리스트">
 <meta name="twitter:description" content="BL 콜라보 팝업스토어·카페 굿즈 리스트와 구매 특전 계산기.">
-<meta name="twitter:image" content="https://rinixxxrini.github.io/img/og.jpg?v=20261127">
+<meta name="twitter:image" content="https://rinixxxrini.github.io/img/og.jpg?v=20261211">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1090,6 +1090,31 @@ const PB_ITEMS = [
   {no:16,tag:"05-1",cat:"상품",name:"컨셉 포토 세트",sub:"아크릴 포토카드 키링 6종 + 엽서 6종",price:96000},
   {no:17,tag:"05-2",cat:"상품",name:"랜덤 컨셉 포토",sub:"아크릴 포토카드 키링 1종 + 엽서 1종 (랜덤)",price:16000,limit:10,note:"1인 10개까지"},
 ];
+const BN_IMGS = {"1": "img/bn_imgs/1-3654b9a0.jpg", "2": "img/bn_imgs/2-a820ec2b.jpg", "3": "img/bn_imgs/3-9f704c99.jpg", "4": "img/bn_imgs/4-f33b6785.jpg", "5": "img/bn_imgs/5-01e87259.jpg", "6": "img/bn_imgs/6-f222dcde.jpg", "7": "img/bn_imgs/7-b34c2288.jpg", "11": "img/bn_imgs/11-96ab16d8.jpg", "12": "img/bn_imgs/12-90aa5a77.jpg", "14": "img/bn_imgs/14-3c5e32f8.jpg", "15": "img/bn_imgs/15-b5bbf8a1.jpg", "16": "img/bn_imgs/16-25ae6f4b.jpg", "17": "img/bn_imgs/17-b7b50d99.jpg", "18": "img/bn_imgs/18-ab03ff84.jpg", "19": "img/bn_imgs/19-b8b3850b.jpg", "21": "img/bn_imgs/21-ee80c024.jpg", "13": "img/bn_imgs/12-90aa5a77.jpg"};
+const BN_GIMG = {"coaster": "img/bn_gimg/coaster-595e13cc.jpg", "postcard": "img/bn_gimg/postcard-b48b5044.jpg", "poster": "img/bn_gimg/poster-7469b2ff.jpg", "mini": "img/bn_gimg/mini-a5e0589d.jpg"};
+const BN_COVER = "img/bn_cover/cover-5cdc5b42.jpg";
+const BN_BOARD = "img/bn_guides/menu-25e1e208.jpg";
+const BN_GUIDES = [{"title": "메뉴", "img": "img/bn_guides/menu-25e1e208.jpg"}, {"title": "상품 안내", "img": "img/bn_guides/md-b215bf7f.jpg"}, {"title": "캡슐머신 한정 상품", "img": "img/bn_guides/capsule-efa8ee72.jpg"}, {"title": "증정품 안내", "img": "img/bn_guides/gift-4cc51ec6.jpg"}, {"title": "포토카드 증정 이벤트", "img": "img/bn_guides/event-1a4bd786.jpg"}, {"title": "이벤트 정보 · 예약 안내", "img": "img/bn_guides/info-fcf7804e.jpg"}, {"title": "메인 이미지", "img": "img/bn_guides/kv-09ceed8e.jpg"}];
+const BN_CATS = ["카페 메뉴","상품"];
+const BN_ITEMS = [
+  {no:1,tag:"M1",cat:"카페 메뉴",name:"<김은총> 멜론 소다",sub:"내가 너희를 어떻게 싫어하겠어.",price:7000,noElig:true},
+  {no:2,tag:"M2",cat:"카페 메뉴",name:"<주현우> 솔티 카라멜 라떼",sub:"나는 계속 널 좋아할테니까.",price:6500,noElig:true},
+  {no:3,tag:"M3",cat:"카페 메뉴",name:"<신이안> 논알콜 패션후르츠 모히또",sub:"거 봐. 난 네가 좋아하는 것만 한다니까.",price:7000,noElig:true},
+  {no:4,tag:"M4",cat:"카페 메뉴",name:"<이안&은총> 카라멜 팝콘&바베큐 오징어",sub:"그러니까 우리 다시 보는 거야.",price:8500,noElig:true},
+  {no:5,tag:"M5",cat:"카페 메뉴",name:"<현우&은총> 브런치 정식",sub:"난 네가 필요할 때면 언제든 달려올거야.",price:9000,noElig:true},
+  {no:6,tag:"M6",cat:"카페 메뉴",name:"<은총의 밤> 초코 트라이앵글 케이크",sub:"너네가 있어서 다행이야.",price:9000,noElig:true},
+  {no:7,tag:"M7",cat:"카페 메뉴",name:"캐릭터 쿠키 (2종)",price:4000,vars:["버터","초코"],noElig:true},
+  {no:11,tag:"01",cat:"상품",name:"디오라마 아크릴 스탠드 (1종)",price:32000},
+  {no:12,tag:"02-1",cat:"상품",name:"A5 일러스트 색지 세트 (4종)",price:32000},
+  {no:13,tag:"02-2",cat:"상품",name:"A5 일러스트 색지 낱개 (1종 랜덤)",price:8000},
+  {no:14,tag:"03",cat:"상품",name:"리스 키링 세트",sub:"리스 키링 1종 + 미니 참 2종",price:15000},
+  {no:15,tag:"04",cat:"상품",name:"크리스마스 세트",sub:"A4 박포스터 1종 + A5 박포스터 1종 + 포토카드 1종",price:14000},
+  {no:16,tag:"05",cat:"상품",name:"은총의 기록 세트",sub:"인화사진 2종 + 폴라로이드 엽서 4종 + 띠부 스티커 4종",price:11000},
+  {no:17,tag:"06",cat:"상품",name:"The S세트 (리뉴얼)",sub:"일러스트 엽서 10종 + 렌티큘러 엽서 2종 + 변온 엽서 1종 + 포토카드 1종",price:26000,note:"19세 미만 구매 불가 · 결제 시 신분증 확인"},
+  {no:18,tag:"07",cat:"상품",name:"콜렉트 바인더 1종 + 일러스트 엽서 2종",sub:"표지 265×315mm, 속지 A4 · 속지: 색지용/엽서용/포스터용/코스터용/미니 포토카드용 각 3매씩 15매",price:25000},
+  {no:19,tag:"08",cat:"상품",name:"Winter Ornament 세트",sub:"쿠션 키링 1종 + 종이 오너먼트 1종",price:18000},
+  {no:21,tag:"CM",cat:"캡슐머신",name:"마이크로 미니픽 (8종 랜덤)",sub:"캡슐머신 한정 · 세로 30mm 이내 · 1회 5,000원으로 계산",price:5000,noBenefit:true,note:"캡슐머신 이용 금액은 콜라보 상품과 합산되지 않아 증정품 대상에서 제외돼요"},
+];
 const PL_COVER = "img/pl_cover/cover-810077b0.jpg";
 const PL_IMGS = {"1": "img/pl_imgs/1-740b688d.jpg", "2": "img/pl_imgs/2-ac8dda79.jpg", "3": "img/pl_imgs/3-7f7a1f38.jpg", "4": "img/pl_imgs/4-bd7bf479.jpg", "5": "img/pl_imgs/5-b17ed1e6.jpg", "6": "img/pl_imgs/6-901393cb.jpg", "7": "img/pl_imgs/7-bafe4613.jpg", "8": "img/pl_imgs/8-dfb8818d.jpg", "9": "img/pl_imgs/9-33f6c7bf.jpg", "10": "img/pl_imgs/10-4ef2654a.jpg", "11": "img/pl_imgs/11-82b5e652.jpg", "12": "img/pl_imgs/12-937864ee.jpg", "21": "img/pl_imgs/21-b328cac7.jpg", "22": "img/pl_imgs/22-b4b82106.jpg", "23": "img/pl_imgs/23-25ec5869.jpg", "24": "img/pl_imgs/24-d9dbe72c.jpg", "25": "img/pl_imgs/25-e6e258ed.jpg", "26": "img/pl_imgs/26-fb2bdbe2.jpg", "27": "img/pl_imgs/27-7cbbba8c.jpg", "28": "img/pl_imgs/28-a4e65366.jpg", "29": "img/pl_imgs/29-384d217f.jpg", "30": "img/pl_imgs/30-f665032f.jpg", "31": "img/pl_imgs/31-cd46b1d3.jpg", "32": "img/pl_imgs/32-2fe25643.jpg", "33": "img/pl_imgs/33-7282055d.jpg"};
 const PL_GIMG = {"set1": "img/pl_gimg/set1-31af1fda.jpg", "set2": "img/pl_gimg/set2-21e8bdbf.jpg", "coaster": "img/pl_gimg/coaster-28a7d321.jpg", "set3": "img/pl_gimg/set3-67aaa804.jpg", "card": "img/pl_gimg/card-b2b1f3b3.jpg", "pc": "img/pl_gimg/pc-34c77b94.jpg"};
@@ -1375,6 +1400,67 @@ const EVENTS = [{
     ]
   },
   guides:[PZ_GUIDES[0], ...PZ_GUIDES_ALL]
+},{
+  id:"bn",
+  work:"은총의 밤",
+  kw:"은총의 밤 은총의밤 은밤 a blessed night blessed night 강언니 미스피엠 김은총 주현우 신이안 은총 현우 이안 모펀 mofun 홍대 AK",
+  rsv:true,
+  title:"은총의 밤 × MOFUN",
+  cardSub:"모펀 카페 AK PLAZA 홍대",
+  sub:"모펀 카페 AK PLAZA 홍대",
+  subFull:"은총의 밤 모펀 콜라보 카페(AK PLAZA 홍대) 계산기",
+  dates:"2026.12.18(금) - 2027.1.10(일)",
+  imgs:BN_IMGS, gimg:BN_GIMG,
+  menuBoard:BN_BOARD, menuCat:"카페 메뉴",
+  cover:BN_COVER,
+  hasLd:true,
+  ldLabel:"캡슐머신",
+  ldCat:"캡슐머신",
+  combineCarts:true,
+  catLabel:"구분",
+  cats:BN_CATS,
+  items:BN_ITEMS,
+  giftTitle:"증정품",
+  cartHint:"장바구니 1개 = 영수증 1건이에요. 증정품은 당일 영수증에 한해 합산돼서 모든 장바구니를 합쳐 계산해요. 캡슐머신(마이크로 미니픽)은 증정품 계산에서 빠져요.",
+  gifts:[
+    {id:"coaster",cafe:true,short:"코스터",name:"코스터 (8종)",cond:"콜라보 메뉴 1개당 1매 랜덤 · 당일 메뉴 8개 이상이면 8종 전부 증정",img:"coaster",rule:{type:"items",nos:[1,2,3,4,5,6,7]},unit:"매"},
+    {id:"postcard",short:"일러스트 엽서",name:"일러스트 엽서 (16종)",cond:"콜라보 상품 1만원 당 1매 랜덤 · 당일 16만원 이상이면 16종 전부 증정",img:"postcard",rule:{type:"per",amount:10000,cap:16},unit:"매"},
+    {id:"poster",short:"A4 포스터",name:"A4 포스터 (3종)",cond:"콜라보 상품 5만원 당 1매 랜덤 · 당일 15만원 이상이면 3종 전부 증정",img:"poster",rule:{type:"per",amount:50000,cap:3},unit:"매"},
+  ],
+  notes:[
+    "12/18(금)~12/20(일)은 사전 예약한 사람만 카페 이용과 상품 구매가 돼요.",
+    "12/21(월)부터는 좌석 이용은 사전 예약이 필요하고, 예약 없이 가면 식음료 테이크아웃과 상품 구매만 돼요. 좌석이 남으면 앉을 수도 있지만, 대기 인원이 많으면 현장 대기 시스템으로 운영될 수 있어요.",
+    "예약은 12/13(일) 오후 8시 네이버 예약으로 열려요. 예약금 3,000원(카페 이용 시 차감) · 1회 최대 4인(1인 이용 시 2인으로 예약) · 당일 예약·취소 불가, 예약 부도 시 예약금 환불 안 돼요.",
+    "회차: 1회 11:00~12:30 · 2회 13:00~14:30 · 3회 15:00~16:30 · 4회 17:00~18:30 · 5회 19:00~20:30. 주문은 회차 종료 30분 전에 마감돼요.",
+    "결제와 주문은 예약자가 먼저예요. 비예약자는 회차 시작 30분 뒤부터 결제·주문할 수 있어요.",
+    "운영 시간 11:00~22:00 (공휴일·주말 10:30 입장) · 메뉴 최종 주문 20시(이후엔 상품 결제만), 매장 마감 21시 30분(상품 결제·증정 최종 마감).",
+    "증정품은 당일 영수증에 한해 합산해서 줘요. 엽서·포스터는 ‘콜라보 상품’ 금액 기준이라 카페 메뉴 금액은 포함하지 않고 계산했어요. (메뉴는 코스터만 증정)",
+    "캡슐머신 한정 마이크로 미니픽(1회 5,000원)은 콜라보 상품과 합산되지 않아 증정품 대상에서 빠져요. 콜라보가 끝나면 판매도 끝나요.",
+    "증정품은 콜라보 기간 내 소진될 수 있어요. 오프라인과 온라인 구매 금액은 합산되지 않아요.",
+    "The S세트(리뉴얼)는 19세 미만 구매 불가 상품이라 결제할 때 신분증을 확인해요.",
+    "카페 이용 시 1인 1메뉴 이상 주문이 원칙이고, 외부 음식 반입은 제한돼요. 식음료와 함께 나가는 허브와 장식품은 교환·환불 대상이 아니에요.",
+    "장소: 모펀 카페 AK PLAZA 홍대 5층 (서울 마포구 양화로 188) · 홍대입구역 4번 출구. 변동 사항은 @mofun_collabo1 에서 안내해요.",
+    "공정상 생길 수 있는 흔적은 정상 범위라 교환이 어려워요. 상품 이미지는 시안이라 실제와 조금 다를 수 있어요."
+  ],
+  complete:{
+    title:"포토카드 증정 이벤트 (12/18~1/10)",
+    sub:"인증은 1인 1일 1회 최대 3장 · 체크는 자정이 지나면 풀려요",
+    items:[
+      {k:"e1",daily:true,img:"mini",name:"① SNS 팔로우 + 리트윗 · 미니 포토카드 1장 (랜덤)",cond:"모펀 콜라보카페 AK PLAZA 홍대점 계정(@mofun_collabo1) 팔로우 & <은총의 밤> 콜라보 안내문 리트윗"},
+      {k:"e2",daily:true,img:"mini",name:"② 메뉴 주문 인증 · 미니 포토카드 1장 (랜덤)",cond:"콜라보 메뉴 주문 후 SNS에 필수 해시태그와 함께 사진 업로드 → 메뉴 구매 영수증을 가지고 모펀 스태프에게 인증"},
+      {k:"e3",daily:true,img:"mini",name:"③ 상품 구매 인증 · 미니 포토카드 1장 (랜덤)",cond:"콜라보 상품 구매 후 SNS에 필수 해시태그와 함께 사진 업로드 → 상품 구매 영수증을 가지고 모펀 스태프에게 인증"}
+    ],
+    collect:{n:9,title:"미니 포토카드 도감"},
+    note:"필수 해시태그: #은총의밤 #강언니 #미스피엠 #모펀 #콜라보카페 · 미니 포토카드 9종 중 랜덤",
+    notes:[
+      "이벤트 기간 내 콜라보 상품 또는 메뉴 결제 영수증을 가지고 가면 인증할 수 있어요.",
+      "인증하면 결제 영수증에 ‘당일 인증 확인 도장’을 찍어줘요. 실물 영수증을 꼭 가져가야 해요.",
+      "콜라보 기간 동안 같은 영수증으로 재인증할 수 있어요. 인증은 1인당 1일 1회, 최대 3장까지예요.",
+      "인증용 사진에는 도용 방지를 위해 날짜와 아이디·닉네임 워터마크를 넣기를 권장해요.",
+      "증정품은 소진되면 증정이 끝나요. 공정상 생긴 흔적은 정상 범위라 교환이 어려워요."
+    ]
+  },
+  guides:BN_GUIDES
 },{
   id:"pb",
   work:"조개소년",
@@ -2485,7 +2571,7 @@ const EVENTS = [{
 const GROUPS = {
   kdl:{work:"키스 미 이프 유 캔\n디자이어 미 이프 유 캔",kw:"키스 미 이프 유 캔 디자이어 미 이프 유 캔 키이프 디이프 kiss me if you can desire me if you can 키스 디자이어 랜드 굿즈모먼트 goodsmoment",title:"Kiss × Desire Land",sub:"굿즈모먼트 2F · 4F",dates:"2026.10.8(목) - 2026.11.1(일)",cover:KD_COVER,parts:["kdl-pop","kdl-cafe"],entry:"kdl-pop"}
 };
-const HOME = [{ev:"pb"},{ev:"mn"},{ev:"xm"},{ev:"pl"},{ev:"dc"},{ev:"tm"},{ev:"wf"},{ev:"pz"},{ev:"ss"},{ev:"gs"},{ev:"af"},{ev:"jp"},{ev:"sp"},{ev:"usl"},{ev:"ws"},{ev:"jinx"},{group:"kdl"},{ev:"lap"},{ev:"sg"},{ev:"mtg"},{ev:"bv"},{ev:"sh"}];
+const HOME = [{ev:"bn"},{ev:"pb"},{ev:"mn"},{ev:"xm"},{ev:"pl"},{ev:"dc"},{ev:"tm"},{ev:"wf"},{ev:"pz"},{ev:"ss"},{ev:"gs"},{ev:"af"},{ev:"jp"},{ev:"sp"},{ev:"usl"},{ev:"ws"},{ev:"jinx"},{group:"kdl"},{ev:"lap"},{ev:"sg"},{ev:"mtg"},{ev:"bv"},{ev:"sh"}];
 
 /* 날짜는 KST(한국 시간) 기준으로 판단해요 */
 const kstToday = () => { const d = new Date(Date.now() + 9*3600e3); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()); };
