@@ -11,14 +11,14 @@
 <meta property="og:title" content="GOODS LIST · BL 콜라보 팝업 & 카페 리스트">
 <meta property="og:description" content="BL 콜라보 팝업스토어·카페 굿즈 리스트와 구매 특전 계산기. 굿즈를 담으면 특전 개수와 합계를 바로 계산해요.">
 <meta property="og:url" content="https://rinixxxrini.github.io/">
-<meta property="og:image" content="https://rinixxxrini.github.io/img/og.jpg?v=20261224">
+<meta property="og:image" content="https://rinixxxrini.github.io/img/og.jpg?v=20261229">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GOODS LIST · BL 콜라보 팝업 & 카페 리스트">
 <meta name="twitter:description" content="BL 콜라보 팝업스토어·카페 굿즈 리스트와 구매 특전 계산기.">
-<meta name="twitter:image" content="https://rinixxxrini.github.io/img/og.jpg?v=20261224">
+<meta name="twitter:image" content="https://rinixxxrini.github.io/img/og.jpg?v=20261229">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1175,6 +1175,34 @@ const PL_ITEMS = [
   {no:32,cat:"아크릴",name:"개굴씨 아크릴 집게",price:7000},
   {no:33,cat:"지류",name:"개굴씨 떡메모지",price:5000},
 ];
+const NN_IMGS = {"1": "img/nn_imgs/1-333123b1.jpg", "2": "img/nn_imgs/2-72720d93.jpg", "3": "img/nn_imgs/3-4deb7a75.jpg", "4": "img/nn_imgs/4-80eff363.jpg", "5": "img/nn_imgs/5-778eb489.jpg", "6": "img/nn_imgs/6-fe8c2aa9.jpg", "7": "img/nn_imgs/7-f424087b.jpg", "8": "img/nn_imgs/8-e05c5675.jpg", "11": "img/nn_imgs/11-aeaf3265.jpg", "12": "img/nn_imgs/12-3ad34b5e.jpg", "13": "img/nn_imgs/13-625335e7.jpg", "14": "img/nn_imgs/14-313e38a4.jpg", "15": "img/nn_imgs/15-da6be034.jpg", "16": "img/nn_imgs/16-87b2b19c.jpg", "17": "img/nn_imgs/17-88cfd113.jpg", "18": "img/nn_imgs/18-6ad58956.jpg", "19": "img/nn_imgs/19-8c7ea0b9.jpg", "20": "img/nn_imgs/20-105f6ae5.jpg", "21": "img/nn_imgs/21-b627bd98.jpg", "27": "img/nn_imgs/27-9cc0a241.jpg"};
+const NN_GIMG = {"coaster": "img/nn_gimg/coaster-d8626816.jpg", "stamp": "img/nn_gimg/stamp-f8ea5e8c.jpg", "seal": "img/nn_gimg/seal-b7bf44e1.jpg", "pc": "img/nn_gimg/pc-6ed683f8.jpg", "postcard": "img/nn_gimg/postcard-5b688bb4.jpg", "set": "img/nn_gimg/set-65912d28.jpg"};
+const NN_GUIDES = [{"title": "일정 · 예약 · 공지", "img": "img/nn_guides/info-4a461041.jpg"}, {"title": "콜라보 메뉴", "img": "img/nn_guides/menu-dca084a2.jpg"}, {"title": "MD 1", "img": "img/nn_guides/md1-f1ca5884.jpg"}, {"title": "MD 2", "img": "img/nn_guides/md2-84af03c5.jpg"}, {"title": "메뉴 스탬프 · 해시태그 이벤트", "img": "img/nn_guides/event-d1a55fcb.jpg"}, {"title": "증정품 (GIFT)", "img": "img/nn_guides/gift-09714486.jpg"}, {"title": "럭키 드로우 이벤트", "img": "img/nn_guides/ld-215a3c9e.jpg"}];
+const NN_COVER = "img/nn_cover/cover-9f6be8a4.jpg";
+const NN_BOARD = "img/nn_guides/menu-dca084a2.jpg";
+const NN_CATS = ["카페 메뉴","MD","럭키드로우"];
+const NN_ITEMS = [
+  {no:1,tag:"M1",cat:"카페 메뉴",name:"권제이의 다크 카카오 블랙커피",sub:"HOT",price:6500,noElig:true},
+  {no:2,tag:"M2",cat:"카페 메뉴",name:"고이듬의 자몽 아메리카노",price:7000,noElig:true},
+  {no:3,tag:"M3",cat:"카페 메뉴",name:"행운만땅 아쿠아에이드",price:6500,noElig:true},
+  {no:4,tag:"M4",cat:"카페 메뉴",name:"<문꽈 작가님> 밀크쉐이크",price:7000,noElig:true},
+  {no:5,tag:"M5",cat:"카페 메뉴",name:"권제이의 키위 요거트 찹쌀떡",price:8000,noElig:true},
+  {no:6,tag:"M6",cat:"카페 메뉴",name:"고이듬의 애플 새우볶음밥",price:8500,noElig:true},
+  {no:7,tag:"M7",cat:"카페 메뉴",name:"권지성의 망고 치즈케이크",price:8000,noElig:true},
+  {no:8,tag:"C",cat:"카페 메뉴",name:"일러스트 쿠키 (3종)",sub:"이미지 왼쪽부터 1~3번 · 쿠키 2개 주문 시 코스터 1종 랜덤",price:4000,vars:["1번","2번","3번"],noElig:true},
+  {no:11,cat:"MD",name:"아크릴 스탠드",sub:"3종 · 이미지 왼쪽부터 1~3번",price:15000,vars:["1번","2번","3번"],limit:5,perDesign:true},
+  {no:12,cat:"MD",name:"리무버블 스티커팩",price:9500,limit:5},
+  {no:13,cat:"MD",name:"신분증 SET",sub:"신분증 2종, 증명사진 2종",price:14000,limit:5},
+  {no:14,cat:"MD",name:"포토 프레임 SET",sub:"포토카드 2종, 프레임 2종",price:8500,limit:5},
+  {no:15,cat:"MD",name:"입체 마우스 패드 SET",sub:"2종 · 입체 마우스 패드, 포토카드",price:29000,vars:["권제이","고이듬"],limit:5,perDesign:true,note:"19세 미만 구매 불가 상품이에요"},
+  {no:16,cat:"MD",name:"커플 아크릴 스탠드",price:23000,limit:5},
+  {no:17,cat:"MD",name:"렌티큘러 포토카드 SET",price:10000,limit:5},
+  {no:18,cat:"MD",name:"미니 아크릴",sub:"3종 · 이미지 왼쪽 위부터 1~3번",price:8000,vars:["1번","2번","3번"],limit:5,perDesign:true},
+  {no:19,cat:"MD",name:"창문 키링",sub:"2종 · 이미지 왼쪽부터 1~2번",price:9000,vars:["1번","2번"],limit:5,perDesign:true},
+  {no:20,cat:"MD",name:"말랑 캔뱃지 SET",sub:"3종 · 말랑 캔뱃지, 포토카드",price:8500,vars:["블랙","레드","블루"],limit:5,perDesign:true},
+  {no:21,cat:"MD",name:"일러스트 포토카드 (랜덤 2종)",price:3500,note:"구매 수량 제한 없음"},
+  {no:27,tag:"LD",cat:"럭키드로우",name:"럭키 드로우 · 랜덤 뽑기 1회",sub:"투명 포토카드 8종 중 랜덤 1종 · 카운터 결제 후 블라인드 박스로 직접 뽑기",price:2500,noBenefit:true,note:"MD·카페 이용 금액과 합산 불가 · 구매 수량 제한 없음 · 1/8~1/31"},
+];
 const DC_IMGS = {"1": "img/dc_imgs/1-e29c7363.jpg", "2": "img/dc_imgs/2-6ae1a6ae.jpg", "3": "img/dc_imgs/3-ae4ccdb4.jpg", "4": "img/dc_imgs/4-316660d4.jpg", "5": "img/dc_imgs/5-e48c5f83.jpg", "6": "img/dc_imgs/6-4507e925.jpg", "7": "img/dc_imgs/7-15dcf103.jpg", "8": "img/dc_imgs/8-2a10bc42.jpg", "11": "img/dc_imgs/11-4f2b7b52.jpg", "12": "img/dc_imgs/12-bd7c3e4c.jpg", "13": "img/dc_imgs/13-b43ba27c.jpg", "14": "img/dc_imgs/14-df25d1ca.jpg", "15": "img/dc_imgs/15-392ddc2b.jpg", "16": "img/dc_imgs/16-fd7a2ebf.jpg", "17": "img/dc_imgs/17-32ae1d84.jpg", "18": "img/dc_imgs/18-f585ef34.jpg", "19": "img/dc_imgs/19-74e9e5c1.jpg", "20": "img/dc_imgs/20-9b535415.jpg", "21": "img/dc_imgs/21-fa9ffd1b.jpg", "22": "img/dc_imgs/22-9e210925.jpg", "23": "img/dc_imgs/23-4671a6c6.jpg", "24": "img/dc_imgs/24-9f3253e6.jpg", "25": "img/dc_imgs/25-5d5b6b15.jpg", "26": "img/dc_imgs/26-3024852a.jpg", "27": "img/dc_imgs/27-43f1c079.jpg"};
 const DC_GIMG = {"coaster": "img/dc_gimg/coaster-26548c27.jpg", "hbd": "img/dc_gimg/hbd-39196878.jpg", "stamp": "img/dc_gimg/stamp-adc3bc65.jpg", "seal": "img/dc_gimg/seal-fe017f58.jpg", "pc": "img/dc_gimg/pc-9f1ed8b6.jpg", "postcard": "img/dc_gimg/postcard-2d1ee90a.jpg", "set": "img/dc_gimg/set-39055cbc.jpg"};
 const DC_GUIDES = [{"title": "일정 · 예약 · 공지", "img": "img/dc_guides/info-bfc2e238.jpg"}, {"title": "콜라보 메뉴", "img": "img/dc_guides/menu-ccc3cc44.jpg"}, {"title": "MD 1", "img": "img/dc_guides/md1-ac18c6dc.jpg"}, {"title": "MD 2", "img": "img/dc_guides/md2-57f1a372.jpg"}, {"title": "스탬프 · 해시태그 이벤트", "img": "img/dc_guides/event-81d852e6.jpg"}, {"title": "증정품 (GIFT)", "img": "img/dc_guides/gift-c8b1aec4.jpg"}, {"title": "럭키 드로우 이벤트", "img": "img/dc_guides/ld-7df982e7.jpg"}];
@@ -1754,6 +1782,67 @@ const EVENTS = [{
     note:"필수 해시태그: #삼백 #샴록 #플레이어로살아남는방법 #비온아넥스 #비온카페 #인증이벤트 · 비온아넥스 계정 팔로우 확인 후 증정 (트위터 @cafebeon · 인스타그램 @beoncafe.official)"
   },
   guides:PL_GUIDES},{
+  id:"nn",
+  work:"너무 가까운 이웃",
+  kw:"너무 가까운 이웃 너무가까운이웃 너가이 너웃 너웃카페 문꽈 권제이 권재이 고이듬 권지성 투니크 toonique 홍대",
+  rsv:true,
+  title:"너무 가까운 이웃 × Toonique",
+  cardSub:"카페 투니크 홍대점",
+  sub:"카페 투니크 홍대점",
+  subFull:"너무 가까운 이웃 × 투니크 콜라보 카페(홍대점) 계산기",
+  dates:"2027.1.8(금) - 2027.1.31(일)",
+  imgs:NN_IMGS, gimg:NN_GIMG,
+  menuBoard:NN_BOARD, menuCat:"카페 메뉴",
+  cover:NN_COVER,
+  hasLd:true,
+  catLabel:"구분",
+  cats:NN_CATS,
+  items:NN_ITEMS,
+  giftTitle:"증정품",
+  cartHint:"장바구니 1개 = 영수증 1건이에요. 1만원 엽서는 영수증 1건 기준이고, 5만원 SET은 당일 결제 영수증을 합쳐서 받아요. MD는 품목별 최대 5개예요.",
+  multiNote:"5만원 SET은 당일 영수증을 합산해서 받을 수 있고, 1만원 엽서는 영수증 1건 기준이에요. 콜라보 메뉴 금액은 합산에서 제외돼요.",
+  gifts:[
+    {id:"coaster",cafe:true,short:"코스터",name:"코스터 (8종)",cond:"콜라보 메뉴 단품 1개당 1종 랜덤 · 쿠키는 2개 주문 시 1종",img:"coaster",rule:{type:"parts",parts:[{nos:[1,2,3,4,5,6,7]},{nos:[8],div:2}]},unit:"매"},
+    {id:"stamp",cafe:true,short:"스탬프",name:"메뉴 스탬프",cond:"콜라보 메뉴 1개당 1개로 계산 · 실제 구매 시점에만 적립",img:"stamp",rule:{type:"items",nos:[1,2,3,4,5,6,7,8]},unit:"개"},
+    {id:"seal",cafe:true,short:"띠부띠부씰",name:"띠부띠부씰 3종 SET",cond:"스탬프 6개 적립 시 1세트 증정",img:"seal",rule:{type:"items",nos:[1,2,3,4,5,6,7,8],div:6},unit:"세트"},
+    {id:"postcard",short:"일러스트 엽서",name:"일러스트 엽서 (16종)",cond:"콜라보 MD 1만원 당 1종 랜덤 · 영수증 합산 불가(영수증 1건 기준)",img:"postcard",rule:{type:"per",amount:10000},unit:"종"},
+    {id:"set",short:"엽서+홀로그램 SET",name:"엽서 + 홀로그램 포토카드 SET (2종)",cond:"콜라보 MD 5만원 당 1세트 랜덤 · 당일 결제 영수증은 합산 가능",img:"set",rule:{type:"per",amount:50000},unit:"세트",combine:true},
+  ],
+  notes:[
+    "금액 특전(엽서·SET)은 ‘콜라보 MD’ 구매 금액 기준이고 콜라보 메뉴 금액은 합산에서 제외돼요. 럭키 드로우도 합산하지 않고 계산했어요.",
+    "영수증 합산은 당일 결제 건에 한해서만 가능해요. 단, 1만원 특전은 해당되지 않아요. 금액 특전은 소진되면 조기 종료돼요.",
+    "코스터는 콜라보 메뉴 단품 또는 쿠키 2개를 주문하면 1종 랜덤으로 줘요. 코스터와 데코픽은 소진되면 증정이 끝나요.",
+    "메뉴 스탬프 6개를 모으면 띠부띠부씰 3종 SET을 줘요. 영수증이나 메뉴 쿠폰으로는 적립이 어렵고 실제 구매 시점에만 적립돼요. 스탬프 카드는 합산이나 재발급이 안 돼요. (스탬프 계산은 메뉴 1개당 1개로 했어요)",
+    "카페 테이블 이용 시 1인 1메뉴 주문이 필수예요. 모든 메뉴는 현장 상황에 따라 일시 소진될 수 있어요.",
+    "MD 최대 구매 수량은 품목별 5개예요. 일러스트 포토카드와 럭키 드로우는 제한이 없어요. 대량 구매는 온라인 예약 구매를 이용하세요. (온라인 예약 오픈 1/8)",
+    "입체 마우스 패드 SET은 19세 미만 구매 불가 상품이에요.",
+    "럭키 드로우(1회 2,500원, 1/8~1/31)는 카운터에서 결제 후 블라인드 박스로 직접 뽑아요. 콜라보 카페 이용 금액과 합산할 수 없어요.",
+    "운영 시간은 오전 11시~오후 9시이고 타임별 라스트 오더는 마감 15분 전이에요. 위치는 서울 마포구 동교동 147-34 카페 투니크 홍대점이에요.",
+    "네이버 사전 예약은 12/31(목) 오후 6시 오픈이에요. 1회 예약에 본인 포함 최대 2인, 예약금 3,000원(카페 방문 시 환불), 이용 시간 105분이고 당일 예약·취소는 안 돼요. 해당 시간에 방문하지 않으면 예약금은 환불되지 않아요.",
+    "예약 가능 타임: 11:00-12:45 / 13:00-14:45 / 15:00-16:45 / 17:00-18:45 / 19:00-20:45. 본인 확인을 위해 예약자 성함과 핸드폰 번호 뒷자리가 필요해요.",
+    "1/8(금)~1/10(일)에는 네이버 사전 예약자만 카페 이용과 상품 구매를 할 수 있어요. 1/11(월)부터는 비예약자도 식음료 테이크아웃과 상품 구매가 가능하지만 메뉴·MD 결제는 예약자가 우선이에요.",
+    "카페 내부 좌석은 예약자 우선이고(1·2층 동일), 2층 야외 좌석은 비예약자도 쓸 수 있어요. (테이블·좌석 이용 시 1인 1메뉴 필수)",
+    "결제는 예약자 우선이고, 비예약자는 각 타임 오픈 30분 이후부터 결제할 수 있어요. 현장 상황에 따라 달라질 수 있어요."
+  ],
+  complete:{
+    title:"해시태그 이벤트 (일러스트 포토카드 9종)",
+    tab:"해시태그 이벤트",
+    sub:"1일 1인 1회 수령 · 하루 최대 3장 · 체크는 자정이 지나면 풀려요",
+    items:[
+      {k:"h1",daily:true,img:"pc",name:"① 웹툰 공식 플랫폼 전체 회차 소장 인증 (+1장)",cond:"<너무 가까운 이웃> 웹툰 공식 플랫폼에서 전체 회차 소장 인증 · 다운로드 내역으로만 가능하고 스크린샷으로는 참여할 수 없어요"},
+      {k:"h2",daily:true,img:"pc",name:"② MD 구매 인증 게시글 (+1장)",cond:"<너무 가까운 이웃> MD 구매 인증 게시글을 필수 해시태그와 함께 작성"},
+      {k:"h3",daily:true,img:"pc",name:"③ 메뉴 구매 인증 게시글 (+1장)",cond:"<너무 가까운 이웃> 메뉴 구매 인증 게시글을 필수 해시태그와 함께 작성"}
+    ],
+    collect:{n:9,title:"일러스트 포토카드 도감"},
+    note:"카운터에서 당일 게시글을 보여주면 포토카드를 랜덤으로 줘요. 필수 해시태그: #너무가까운이웃 #너웃 #너웃카페 #콜라보카페 #문꽈 #투니크",
+    notes:[
+      "당일 인증이 끝난 영수증은 같은 날 다시 쓸 수 없고, 재발행한 영수증으로는 어떤 경우에도 참여할 수 없어요.",
+      "작품 소장 인증은 다운로드 내역으로만 가능하고 스크린샷으로는 참여할 수 없어요.",
+      "이 이벤트는 증정품이 소진되면 조기 종료돼요."
+    ]
+  },
+  guides:NN_GUIDES
+},{
   id:"dc",
   work:"들이닥치다",
   kw:"들이닥치다 들닥 조은 클라시나 신해범 정류진 해범류진 권세혁 하신성 풍기교육대 투니크 toonique 홍대",
@@ -2657,7 +2746,7 @@ const EVENTS = [{
 const GROUPS = {
   kdl:{work:"키스 미 이프 유 캔\n디자이어 미 이프 유 캔",kw:"키스 미 이프 유 캔 디자이어 미 이프 유 캔 키이프 디이프 kiss me if you can desire me if you can 키스 디자이어 랜드 굿즈모먼트 goodsmoment",title:"Kiss × Desire Land",sub:"굿즈모먼트 2F · 4F",dates:"2026.10.8(목) - 2026.11.1(일)",cover:KD_COVER,parts:["kdl-pop","kdl-cafe"],entry:"kdl-pop"}
 };
-const HOME = [{ev:"bw"},{ev:"bn"},{ev:"pb"},{ev:"mn"},{ev:"xm"},{ev:"pl"},{ev:"dc"},{ev:"tm"},{ev:"wf"},{ev:"pz"},{ev:"ss"},{ev:"gs"},{ev:"af"},{ev:"jp"},{ev:"sp"},{ev:"usl"},{ev:"ws"},{ev:"jinx"},{group:"kdl"},{ev:"lap"},{ev:"sg"},{ev:"mtg"},{ev:"bv"},{ev:"sh"}];
+const HOME = [{ev:"nn"},{ev:"bw"},{ev:"bn"},{ev:"pb"},{ev:"mn"},{ev:"xm"},{ev:"pl"},{ev:"dc"},{ev:"tm"},{ev:"wf"},{ev:"pz"},{ev:"ss"},{ev:"gs"},{ev:"af"},{ev:"jp"},{ev:"sp"},{ev:"usl"},{ev:"ws"},{ev:"jinx"},{group:"kdl"},{ev:"lap"},{ev:"sg"},{ev:"mtg"},{ev:"bv"},{ev:"sh"}];
 
 /* 날짜는 KST(한국 시간) 기준으로 판단해요 */
 const kstToday = () => { const d = new Date(Date.now() + 9*3600e3); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()); };
